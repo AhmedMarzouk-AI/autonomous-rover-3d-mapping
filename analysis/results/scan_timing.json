@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-24T09:13:56.917Z",
+  "source": "firmware/arduino/arduino.ino (constants and blocking calls)",
+  "measurement_block_ms": {
+    "worst_single_ping": 12.01,
+    "worst_readDistanceCm": 52.04,
+    "worst_measureAndSend": 124.08
+  },
+  "continuous_sweep": [
+    {
+      "case": "both sensors at 40 cm",
+      "measure_and_send_ms": 66.07,
+      "sector_period_ms": 140,
+      "traverse_0_to_180_s": 1.68,
+      "front_sector_revisit_s": 3.36
+    },
+    {
+      "case": "both sensors at 100 cm",
+      "measure_and_send_ms": 87.06,
+      "sector_period_ms": 140,
+      "traverse_0_to_180_s": 1.68,
+      "front_sector_revisit_s": 3.36
+    },
+    {
+      "case": "both sensors at 160 cm (max valid)",
+      "measure_and_send_ms": 108.05,
+      "sector_period_ms": 140,
+      "traverse_0_to_180_s": 1.68,
+      "front_sector_revisit_s": 3.36
+    },
+    {
+      "case": "both sensors clear / timeout",
+      "measure_and_send_ms": 124.08,
+      "sector_period_ms": 140,
+      "traverse_0_to_180_s": 1.68,
+      "front_sector_revisit_s": 3.36
+    }
+  ],
+  "stop_and_scan": [
+    {
+      "case": "both sensors at 40 cm",
+      "total_ms": 2848.94,
+      "per_sector_ms": 176.07
+    },
+    {
+      "case": "both sensors at 100 cm",
+      "total_ms": 3121.82,
+      "per_sector_ms": 197.06
+    },
+    {
+      "case": "both sensors at 160 cm (max valid)",
+      "total_ms": 3394.71,
+      "per_sector_ms": 218.05
+    },
+    {
+      "case": "both sensors clear / timeout",
+      "total_ms": 3603.01,
+      "per_sector_ms": 234.08
+    }
+  ],
+  "floor_ir_latency": {
+    "typical_ms": 33.53,
+    "worst_ms": 52.04,
+    "note": "Longest gap between two digitalRead()s of the IR pins. A change during that window is reported at the next check, which is either an \"I:\" line or the IR fields of the next \"D:\" line."
+  },
+  "uart": {
+    "lines": [
+      {
+        "line": "D:90,120,300,0,0",
+        "bytes": 18,
+        "wire_ms": 18.75
+      },
+      {
+        "line": "D:180,300,300,1,1",
+        "bytes": 19,
+        "wire_ms": 19.79
+      },
+      {
+        "line": "I:1,0",
+        "bytes": 7,
+        "wire_ms": 7.29
+      },
+      {
+        "line": "DONE",
+        "bytes": 6,
+        "wire_ms": 6.25
+      }
+    ],
+    "budget": {
+      "baud": 9600,
+      "max_line_bytes": 19,
+      "line_wire_ms": 18.75,
+      "packets_per_s_at_sweep_rate": 7.14,
+      "link_utilisation_pct": 13.39
+    }
+  },
+  "control_loop": {
+    "angular_rate_deg_per_s": 107.14,
+    "angular_resolution_deg": 15,
+    "front_sector_revisit_ms": 3360,
+    "worst_measurement_block_ms": 124.08,
+    "worst_ping_ms": 12.01,
+    "worst_read_ms": 52.04,
+    "servo_travel_15deg_ms_est": 25,
+    "note_servo": "SG90 datasheet figures give roughly 0.1-0.12 s per 60 deg at 4.8 V, so a 15 deg step needs about 25-30 ms of travel; the 110 ms settle window in performFullScan() and the 140 ms sector period both clear that with margin."
+  }
+}

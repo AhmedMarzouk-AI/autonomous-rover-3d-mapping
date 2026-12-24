@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-24T09:14:25.969Z",
+  "runtime": "node v22.24.0",
+  "model_file": "web/ai/uci_model.json",
+  "model_bytes": 34712,
+  "model_kb": 33.9,
+  "architecture": "MLP 18->48->24->5",
+  "actions": [
+    "F",
+    "L",
+    "R",
+    "B",
+    "S"
+  ],
+  "layers": [
+    {
+      "index": 0,
+      "shape": "18 -> 48",
+      "weights": 864,
+      "biases": 48,
+      "activation": "relu"
+    },
+    {
+      "index": 1,
+      "shape": "48 -> 24",
+      "weights": 1152,
+      "biases": 24,
+      "activation": "relu"
+    },
+    {
+      "index": 2,
+      "shape": "24 -> 5",
+      "weights": 120,
+      "biases": 5,
+      "activation": "linear"
+    }
+  ],
+  "parameters_total": 2213,
+  "parameter_bytes_float32": 8852,
+  "reported_val_accuracy": 0.9003,
+  "reported_accuracy_note": "Value copied from the model file's own meta block. It was produced during the training run that created the file and is NOT re-verified here (the training set is not in this repository).",
+  "iterations": 5000,
+  "warmup_iterations": 500,
+  "inference_us": {
+    "mean": 7.16,
+    "mean_trimmed_1pct": 4.207,
+    "median": 4.023,
+    "p95": 5.047,
+    "p99": 40.978,
+    "min": 3.623,
+    "max": 2019.941
+  },
+  "total_wall_ms": 39.6,
+  "inferences_per_second": 126344,
+  "mean_us_excluding_gc_outliers": 4.207,
+  "mean_confidence": 0.9432,
+  "telemetry_rate_hz_from_firmware": 7.14
+}

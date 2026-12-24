@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 935" width="1240" height="935" role="img" aria-label="System architecture of the AI-assisted 3D mapping rover">
+<defs>
+<marker id="arrow-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/></marker>
+<marker id="arrow-0891b2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0891b2"/></marker>
+<marker id="arrow-b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b45309"/></marker>
+<marker id="arrow-be123c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#be123c"/></marker>
+<marker id="arrow-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1240" height="935" fill="#ffffff"/>
+<text x="40" y="44" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">AI-Assisted 3D Mapping &amp; Autonomous Obstacle-Avoidance 4WD Rover</text>
+<text x="40" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">System architecture as built: three layers, one Wi-Fi link, one UART link. No camera, no internet, no cloud.</text>
+<text x="1200" y="44" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#0891b2" font-weight="700" text-anchor="end" letter-spacing="0">dual-MCU · offline</text>
+<rect x="40" y="92" width="1160" height="210" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="40" y="92" width="6" height="210" rx="3" fill="#0891b2"/>
+<text x="62" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Layer 3 · AI &amp; user interface</text>
+<text x="62" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Any phone, tablet or laptop browser on the rover's own Wi-Fi. Runs offline; nothing leaves the device.</text>
+<rect x="64" y="156" width="250" height="124" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="64" y="156" width="250" height="4" rx="2" fill="#0891b2"/>
+<text x="76" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">app.js · control shell</text>
+<text x="76" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">WebSocket client, 10 Hz control loop</text>
+<text x="76" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Modes: manual RC / vector goal</text>
+<text x="76" y="231" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Pre-flight safety check (IR, &lt; 20 cm)</text>
+<text x="76" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">E-STOP button + spacebar</text>
+<rect x="330" y="156" width="270" height="124" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="330" y="156" width="270" height="4" rx="2" fill="#0891b2"/>
+<text x="342" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">map3d.js · Three.js scene</text>
+<text x="342" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">WebGL 3D proximity heatmap</text>
+<text x="342" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">InstancedMesh voxels, 6 cm grid</text>
+<text x="342" y="231" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Live pan/tilt beam + rear ray</text>
+<text x="342" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Path ribbon, trail, goal beacon</text>
+<rect x="616" y="156" width="270" height="124" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="616" y="156" width="270" height="4" rx="2" fill="#0891b2"/>
+<text x="628" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">ai/navigator.js · onboard AI</text>
+<text x="628" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Dead reckoning + sonar flow fix</text>
+<text x="628" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">13-sector occupancy grid (90x90)</text>
+<text x="628" y="231" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">A* planner, potential fields</text>
+<text x="628" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">18-48-24-5 MLP action selector</text>
+<rect x="902" y="156" width="274" height="124" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="902" y="156" width="274" height="4" rx="2" fill="#0891b2"/>
+<text x="914" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">ai/uci_model.json</text>
+<text x="914" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">2,213 weights, 33.9 KB JSON</text>
+<text x="914" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Inputs: 13 sectors + rear + IR</text>
+<text x="914" y="231" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Trained on UCI SCITOS-G5 sonar</text>
+<text x="914" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Inference measured at ~4 us</text>
+<rect x="40" y="322" width="1160" height="230" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="40" y="322" width="6" height="230" rx="3" fill="#059669"/>
+<text x="62" y="352" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Layer 2 · communication &amp; routing (ESP32 master)</text>
+<text x="62" y="372" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Owns Wi-Fi, the web server, the drivetrain PWM and the safety supervisor. Runs the command loop every few ms.</text>
+<rect x="64" y="386" width="240" height="144" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="64" y="386" width="240" height="4" rx="2" fill="#059669"/>
+<text x="76" y="410" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Wi-Fi AP + servers</text>
+<text x="76" y="429" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">SSID "AI-Rover-3D"</text>
+<text x="76" y="445" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">HTTP :80  -&gt;  LittleFS site</text>
+<text x="76" y="461" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">WS   :81  -&gt;  JSON telemetry</text>
+<text x="76" y="477" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">7.1 packets/s at 140 ms/sector</text>
+<rect x="320" y="386" width="250" height="144" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="320" y="386" width="250" height="4" rx="2" fill="#059669"/>
+<text x="332" y="410" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Telemetry &amp; command parser</text>
+<text x="332" y="429" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">RX  "D:th,front,rear,irL,irR"</text>
+<text x="332" y="445" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">RX  "I:irL,irR"   RX  "DONE"</text>
+<text x="332" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">TX  {"cmd":"DIFF","l_spd":...}</text>
+<text x="332" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">UART 9600 8N1, 19-byte max line</text>
+<rect x="586" y="386" width="258" height="144" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="586" y="386" width="258" height="4" rx="2" fill="#be123c"/>
+<text x="598" y="410" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Safety supervisor</text>
+<text x="598" y="429" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Floor IR  -&gt; instant stop</text>
+<text x="598" y="445" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Front &lt; 15 cm in +-30 deg cone</text>
+<text x="598" y="461" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Rear  &lt; 15 cm while reversing</text>
+<text x="598" y="477" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">2.5 s command watchdog</text>
+<text x="598" y="493" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">80 ms active brake, then coast</text>
+<rect x="860" y="386" width="316" height="144" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="860" y="386" width="316" height="4" rx="2" fill="#059669"/>
+<text x="872" y="410" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">L298N drivetrain driver</text>
+<text x="872" y="429" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">ENA/ENB PWM, 0-180 of 255</text>
+<text x="872" y="445" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">IN1-IN4 direction, H-bridge</text>
+<text x="872" y="461" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">Ramp: 35 PWM per 12 ms</text>
+<text x="872" y="477" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">0 -&gt; 180 in ~72 ms</text>
+<text x="872" y="493" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">left/right trim + invert flags</text>
+<rect x="40" y="632" width="1160" height="274" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="40" y="632" width="6" height="274" rx="3" fill="#b45309"/>
+<text x="62" y="662" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Layer 1 · hardware &amp; motion (Arduino Uno slave + chassis)</text>
+<text x="62" y="682" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">The Uno does nothing but measure and point: it never sees the network and never decides where to go.</text>
+<rect x="56" y="700" width="900" height="188" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="722" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#b45309" font-weight="700" text-anchor="start" letter-spacing="0">Arduino Uno (slave)</text>
+<rect x="68" y="734" width="210" height="138" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="68" y="734" width="210" height="4" rx="2" fill="#b45309"/>
+<text x="80" y="758" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Front ultrasonic</text>
+<text x="80" y="777" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">HC-SR04 on the pan turret</text>
+<text x="80" y="793" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">TRIG D4 / ECHO D5</text>
+<text x="80" y="809" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">3-ping median, 4-160 cm</text>
+<text x="80" y="825" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">12000 us pulseIn timeout</text>
+<rect x="290" y="734" width="210" height="138" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="290" y="734" width="210" height="4" rx="2" fill="#b45309"/>
+<text x="302" y="758" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Rear ultrasonic</text>
+<text x="302" y="777" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">HC-SR04, fixed bumper</text>
+<text x="302" y="793" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">TRIG D6 / ECHO D7</text>
+<text x="302" y="809" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">reverse guard</text>
+<text x="302" y="825" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">sonar flow correction</text>
+<rect x="512" y="734" width="210" height="138" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="512" y="734" width="210" height="4" rx="2" fill="#b45309"/>
+<text x="524" y="758" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">Floor IR x2</text>
+<text x="524" y="777" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">digital D2 (left)</text>
+<text x="524" y="793" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">digital D3 (right)</text>
+<text x="524" y="809" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">hazard = HIGH</text>
+<text x="524" y="825" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">z = 0, drop-off</text>
+<rect x="734" y="734" width="210" height="138" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="734" y="734" width="210" height="4" rx="2" fill="#b45309"/>
+<text x="746" y="758" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">SG90 pan servo</text>
+<text x="746" y="777" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">signal D9, Timer1 OC1A</text>
+<text x="746" y="793" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">50 Hz, 0.625-2.375 ms</text>
+<text x="746" y="809" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">0-180 deg, 15 deg steps</text>
+<text x="746" y="825" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">13 sectors, ping-pong</text>
+<rect x="978" y="734" width="210" height="138" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="978" y="734" width="210" height="4" rx="2" fill="#b45309"/>
+<text x="990" y="758" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" letter-spacing="0">4WD chassis</text>
+<text x="990" y="777" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">4x DC gear motors</text>
+<text x="990" y="793" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">OUT1/OUT2 = left pair</text>
+<text x="990" y="809" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">OUT3/OUT4 = right pair</text>
+<text x="990" y="825" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569" font-weight="400" text-anchor="start" letter-spacing="0">2x 18650, 7.4-8.4 V</text>
+<line x1="600" y1="282" x2="600" y2="318" stroke="#0891b2" stroke-width="2" marker-end="url(#arrow-0891b2)"/>
+<line x1="612" y1="318" x2="612" y2="282" stroke="#0891b2" stroke-width="2" marker-end="url(#arrow-0891b2)"/>
+<text x="622" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0891b2" font-weight="600" text-anchor="start" letter-spacing="0">WebSocket JSON: telemetry up, drive commands down</text>
+<line x1="1018" y1="532" x2="1018" y2="730" stroke="#059669" stroke-width="2" marker-end="url(#arrow-059669)"/>
+<text x="1030" y="670" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#059669" font-weight="600" text-anchor="start" letter-spacing="0">ENA / IN1-IN4 / ENB</text>
+<line x1="420" y1="556" x2="420" y2="630" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow-7c3aed)"/>
+<line x1="432" y1="630" x2="432" y2="556" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow-7c3aed)"/>
+<text x="450" y="572" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#7c3aed" font-weight="700" text-anchor="start" letter-spacing="0">UART 9600 8N1</text>
+<text x="450" y="588" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7c3aed" font-weight="400" text-anchor="start" letter-spacing="0">ESP32 TX2 (GPIO19) -&gt; Arduino D10 direct</text>
+<text x="450" y="604" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7c3aed" font-weight="400" text-anchor="start" letter-spacing="0">Arduino D11 -&gt; 1k / 2k divider -&gt; ESP32 RX2 (GPIO16)</text>
+<text x="40" y="926" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#64748b" font-weight="400" text-anchor="start" letter-spacing="0">Source of truth for every pin: firmware/arduino/arduino.ino and firmware/esp32/esp32.ino. The earlier blueprint PDFs in docs/ describe an Arduino-driven drivetrain; the shipped firmware moves it to the ESP32.</text>
+</svg>

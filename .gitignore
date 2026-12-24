@@ -1,0 +1,13 @@
+# build and editor noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Arduino / ESP32 build output
+build/
+*.bin
+*.elf
+*.map
